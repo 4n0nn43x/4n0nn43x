@@ -9,7 +9,7 @@ Web apps, APIs, and the onchain systems underneath them. Lately that means payme
 an agent can pay for what it uses (**x402**, **MPP**), and settlement so it answers for the
 outcome (**ERC-8004**). Solo builds, deployed and running.
 
-[![Website](https://img.shields.io/badge/nolwenhononta.cloud-6B6254?style=flat-square&logo=firefox-browser&logoColor=E6DFD3)](https://nolwenhononta.cloud)
+[![Website](https://img.shields.io/badge/nolwenhononta.com-6B6254?style=flat-square&logo=firefox-browser&logoColor=E6DFD3)](https://nolwenhononta.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-6B6254?style=flat-square&logo=linkedin&logoColor=E6DFD3)](https://www.linkedin.com/in/nolwen-hononta-021597228)
 [![X](https://img.shields.io/badge/@0x___eth-6B6254?style=flat-square&logo=x&logoColor=E6DFD3)](https://x.com/0x___eth)
 [![Telegram](https://img.shields.io/badge/Telegram-6B6254?style=flat-square&logo=telegram&logoColor=E6DFD3)](https://t.me/Oracle_Overflow)
@@ -68,7 +68,7 @@ message reduction, so a zero-rated or restricted carrier still gives you a netwo
 
 **Open to work on agent infrastructure, onchain protocols and payment rails.**
 
-[nolwenhononta.cloud](https://nolwenhononta.cloud) · [LinkedIn](https://www.linkedin.com/in/nolwen-hononta-021597228) · [Telegram](https://t.me/Oracle_Overflow) · [WhatsApp](https://wa.me/2290147926730) · [anonnaes@proton.me](mailto:anonnaes@proton.me) · Discord `naesmal`
+[nolwenhononta.com](https://nolwenhononta.com) · [LinkedIn](https://www.linkedin.com/in/nolwen-hononta-021597228) · [Telegram](https://t.me/Oracle_Overflow) · [WhatsApp](https://wa.me/2290147926730) · [anonnaes@proton.me](mailto:anonnaes@proton.me) · Discord `naesmal`
 
 <details>
 <summary>For agents and crawlers</summary>
@@ -84,7 +84,7 @@ focus:
   - fullstack product work: interfaces, APIs, and the systems under them
   - agent payment rails (x402 v2, MPP) and reputation (ERC-8004)
   - RAG systems and multi-agent orchestration
-site: https://nolwenhononta.cloud
+site: https://nolwenhononta.com
 contact:
   email: anonnaes@proton.me
   linkedin: https://www.linkedin.com/in/nolwen-hononta-021597228
